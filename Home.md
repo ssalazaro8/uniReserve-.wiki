@@ -63,3 +63,8 @@ except PagoError as e:
 - **Arquitectura limpia**: la lógica de negocio está separada de la vista y del repositorio.
 - **Patrones de diseño**: Builder para reservas, Repository para acceso a datos, Service Layer para orquestación.
 - **Escalable**: el monolito puede evolucionar hacia capas independientes sin reescribir la lógica existente.
+
+
+# Diagrama clases
+![Diagrama clases taller1](https://github.com/user-attachments/assets/2e472e04-10c2-431e-8324-31227c31d38d)
+
